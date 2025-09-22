@@ -1,0 +1,140 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgb(167, 84, 84);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding:20px;
+    
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+.films-list {
+    width: 30%;
+    max-height: 80vh;
+    overflow-y: auto;
+    border-right: 2px solid white;
+    padding-right: 10px;
+}
+.films-list ul {
+    list-style: none;
+}
+.img-thumbnail {
+    width: 100%;
+    cursor:pointer;
+    margin-bottom: 10px;
+    border: 2px solid white;
+    transition: transform 0.2s ease;
+
+}
+img:hover {
+    transform: scale(0.95);
+}
+button {
+    padding: 10px 20px;
+    background-color: white;
+    color: black;
+    border: none;
+    cursor: pointer;
+
+}
+
+/* Sidebar films list */
+#films {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#films li {
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  background: #131212;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+#films li:hover {
+  background: #e8e8e8;
+}
+
+/* Sold out films */
+#films li.sold-out {
+  color: #aaa;
+  text-decoration: line-through;
+  background: #0e0b0b;
+  cursor: not-allowed;
+}
+
+/* Delete button ❎ */
+#films li button {
+  background: transparent;
+  border: none;
+  color: #ff4d4d;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0 5px;
+}
+
+#films li button:hover {
+  color: #cc0000;
+  transform: scale(1.1);
+}
+
+/* Film details section */
+#poster {
+  max-width: 250px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+  margin-bottom: 12px;
+}
+
+#title {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+#description {
+  margin: 10px 0;
+  color: #444;
+  line-height: 1.4;
+}
+
+#buy-ticket {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  background: #28a745;
+  color: #6a3d3d;
+  transition: background 0.2s ease;
+}
+
+#buy-ticket:hover:not(:disabled) {
+  background: #218838;
+}
+
+#buy-ticket:disabled {
+  background: #999;
+  cursor: not-allowed;
+}

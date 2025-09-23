@@ -51,5 +51,24 @@
       "poster": "https://m.media-amazon.com/images/M/MV5BMTNhMDJmNmYtNDQ5OS00ODdlLWE0ZDAtZTgyYTIwNDY3OTU3XkEyXkFqcGc@._V1_.jpg"
     }
   ],
-  "tickets": []
+  "tickets": [
+         {
+      "id": "1",
+      "movie_id": "1",
+      "purchase_time": "2024-10-01T15:00:00Z"
+    },
+    {
+      "id": "2",
+      "movie_id": "2",
+      "purchase_time": "2024-10-01T15:00:00Z"
+    },
+    {
+      "id": "3",
+      "movie_id": "3",
+      "purchase_time": "2024-10-01T16:00:00Z"
+    }
+
+    
+  ]
+
 }
